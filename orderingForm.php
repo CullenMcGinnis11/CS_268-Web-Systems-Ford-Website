@@ -9,9 +9,9 @@
     <title>Ford Order Form</title>
 
     <!-- CSS and JavaScript files -->
-    <link rel="stylesheet" href="generalCSS.css">
-    <link rel="stylesheet" href="vehiclePages.css">
-    <link rel="stylesheet" href="otherPages.css">
+    <link rel="stylesheet" href="css/generalCSS.css">
+    <link rel="stylesheet" href="css/vehiclePages.css">
+    <link rel="stylesheet" href="css/otherPages.css">
     <script src="/js/script.js" defer></script>
 </head>
 
@@ -44,7 +44,7 @@
             <h2>Vehicle Information</h2>
             <p>This is only a demonstration for the class. No actual order will be placed.</p>
 
-            <form id="orderForm">
+            <form id="orderForm" method="post">
 
                 <!-- vehicle selection -->
                 <label for="vehicle">Choose a Vehicle:</label>
@@ -110,9 +110,6 @@
                 <label for="email">Email Address:</label>
                 <input type="email" id="email" name="email" required>
 
-                <label for="phone">Phone Number (Optional):</label>
-                <input type="tel" id="phone" name="phone">
-
                 <!-- additional comments -->
                 <label for="comments">Additional Comments:</label>
                 <textarea id="comments" name="comments" rows="4"></textarea>
@@ -135,6 +132,53 @@
     <footer>
         <p>Ford Vehicle Showcase - CS 268 Student Project</p>
     </footer>
+<?php
+if($_SERVER["REQUEST_METHOD"] ==="POST") {
+    $type = htmlspecialchars($_POST['vehicle']);
+    $color = htmlspecialchars($_POST['vehicleColor']);
+    $trim = htmlspecialchars($_POST['trim']);
+    $fullname = htmlspecialchars($_POST['fullName']);
+    $email = htmlspecialchars($_POST['email']);
+    $comments = htmlspecialchars($_POST['comments']);
 
+    
+    $servername = "localhost";
+$username = "root";
+$password = "";
+//disable mysqli error report
+mysqli_report(MYSQLI_REPORT_OFF);
+// Create connection
+//i here means improved
+$conn = new mysqli($servername, $username, $password);
+// Check connection
+if ($conn->connect_error){
+    //Print a message and terminate the current script:
+    die("Connection failed: ".$conn->connect_error);
+}
+$sql = "USE fordWebsite;";
+
+if ($conn->query($sql) === TRUE) {
+    echo "Database changed successfully"."<br>";
+} 
+else {
+    echo "Error changing database: " . $conn->error."<br>";
+}
+
+    $sql = "INSERT INTO orderForm(type, color, trim, fullname, email, comments) VALUES ('$type', '$color', '$trim', '$fullname', '$email', '$comments')";
+    $result = $conn->query($sql);
+
+    if ($result) {
+        echo "New record created successfully"."<br>";
+    } 
+    else {
+        echo "Error: " . $sql . "<br>" . mysqli_error($conn)."<br>";
+    }
+
+echo "Create Database and Table successfully"."<br>";
+$conn->close(); 
+}
+
+
+?>
 </body>
 </html>

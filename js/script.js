@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Show a message when the visitor reviews the form.
     form.addEventListener("submit", function (event) {
-        event.preventDefault();
+        // event.preventDefault();
 
         var vehicle = document.getElementById("vehicle").value;
         var message = document.getElementById("orderMessage");
