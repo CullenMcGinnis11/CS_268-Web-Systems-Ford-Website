@@ -2,7 +2,7 @@
 require_once __DIR__ . '/functions.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
-    header('Location: Account.php');
+    header('Location: account.php');
     exit;
 }
 
@@ -22,5 +22,5 @@ setcookie(session_name(), '', [
     'samesite' => 'Lax',
 ]);
 session_destroy();
-header('Location: Login.php');
+header('Location: login.php');
 exit;

@@ -9,6 +9,7 @@ session_set_cookie_params([
 session_start();
 header('Cache-Control: no-store');
 
+// Connect to the account database using the local settings.
 function connect_database()
 {
     $config = require __DIR__ . '/config.php';
@@ -46,6 +47,7 @@ function check_user($username_input, $password_input)
     return null;
 }
 
+// Create a user with a hashed password.
 function register_user($username_input, $password_input)
 {
     $conn = connect_database();
@@ -80,12 +82,14 @@ function csrf_token()
     return $_SESSION['csrf_token'];
 }
 
+// Check the submitted token against the current session.
 function valid_csrf_token()
 {
     return isset($_SESSION['csrf_token'])
         && hash_equals($_SESSION['csrf_token'], post_value('csrf_token'));
 }
 
+// Check whether this session belongs to a signed-in user.
 function logged_in()
 {
     return isset($_SESSION['user_id'], $_SESSION['username']);

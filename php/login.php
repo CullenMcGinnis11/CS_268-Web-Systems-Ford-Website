@@ -2,7 +2,7 @@
 require_once __DIR__ . '/functions.php';
 
 if (logged_in()) {
-    header('Location: Account.php');
+    header('Location: account.php');
     exit;
 }
 
@@ -30,7 +30,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $_SESSION['user_id'] = $user['id'];
                 $_SESSION['username'] = $user['username'];
                 unset($_SESSION['csrf_token']);
-                header('Location: Account.php');
+                header('Location: account.php');
                 exit;
             }
             $error = 'Incorrect username or password.';
@@ -42,7 +42,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $page_title = 'Log in';
-require __DIR__ . '/accountHeader.php';
+require __DIR__ . '/accountheader.php';
 ?>
     <main class="account-main">
         <section class="car account-card" aria-labelledby="welcome-title">
@@ -57,7 +57,7 @@ require __DIR__ . '/accountHeader.php';
             <?php endif; ?>
 
             <!-- Same field names and POST method as the classroom example. -->
-            <form action="Login.php" method="post">
+            <form action="login.php" method="post">
                 <input type="hidden" name="csrf_token" value="<?php echo escape_html(csrf_token()); ?>">
 
                 <label for="username">Username:</label>
@@ -73,8 +73,8 @@ require __DIR__ . '/accountHeader.php';
                 </div>
             </form>
 
-            <p class="account-links">Don't have an account? <a href="Register.php">Click here to sign up</a>.</p>
-            <p class="account-links"><a href="homePage.html">Back to home</a></p>
+            <p class="account-links">Don't have an account? <a href="register.php">Click here to sign up</a>.</p>
+            <p class="account-links"><a href="../homepage.html">Back to home</a></p>
         </section>
     </main>
-<?php require __DIR__ . '/accountFooter.php'; ?>
+<?php require __DIR__ . '/accountfooter.php'; ?>

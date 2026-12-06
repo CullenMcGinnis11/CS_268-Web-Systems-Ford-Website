@@ -9,26 +9,27 @@
     <title>Ford Order Form</title>
 
     <!-- CSS and JavaScript files -->
-    <link rel="stylesheet" href="css/generalcss.css">
-    <link rel="stylesheet" href="css/vehiclepages.css">
-    <link rel="stylesheet" href="css/otherpages.css">
-    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="../css/generalcss.css">
+    <link rel="stylesheet" href="../css/vehiclepages.css">
+    <link rel="stylesheet" href="../css/otherpages.css">
+    <script src="../js/script.js" defer></script>
 </head>
 
 <body>
 
     <!-- NAVBAR -->
     <div class="flex-container">
-        <div><a href="homepage.html">FORD HOME</a></div>
-        <div><a href="trucks.html">FORD Truck</a></div>
-        <div><a href="sedan.html">FORD Sedan</a></div>
-        <div><a href="sportcars.html">FORD Sport</a></div>
-        <div><a href="suv.html">FORD SUV</a></div>
-        <div><a href="haulingvehicles.html">FORD Haul</a></div>
-        <div><a href="electricvehicles.html">FORD Electric</a></div>
-        <div><a href="commericalvehicles.html">FORD Commerical</a></div>
+        <div><a href="../homepage.html">FORD HOME</a></div>
+        <div><a href="../trucks.html">FORD Truck</a></div>
+        <div><a href="../sedan.html">FORD Sedan</a></div>
+        <div><a href="../sportcars.html">FORD Sport</a></div>
+        <div><a href="../suv.html">FORD SUV</a></div>
+        <div><a href="../haulingvehicles.html">FORD Haul</a></div>
+        <div><a href="../electricvehicles.html">FORD Electric</a></div>
+        <div><a href="../commericalvehicles.html">FORD Commerical</a></div>
         <div><a href="orderingform.php">FORD Order</a></div>
-        <div><a href="fordhistory.html">FORD History</a></div>
+        <div><a href="../fordhistory.html">FORD History</a></div>
+        <div><a href="login.php">FORD Login</a></div>
     </div>
 
     <!-- page header -->

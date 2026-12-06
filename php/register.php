@@ -2,7 +2,7 @@
 require_once __DIR__ . '/functions.php';
 
 if (logged_in()) {
-    header('Location: Account.php');
+    header('Location: account.php');
     exit;
 }
 
@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         try {
             register_user($username, $password);
             $_SESSION['registered'] = true;
-            header('Location: Login.php');
+            header('Location: login.php');
             exit;
         } catch (mysqli_sql_exception $e) {
             if ((int) $e->getCode() === 1062) {
@@ -40,7 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $page_title = 'Create an account';
-require __DIR__ . '/accountHeader.php';
+require __DIR__ . '/accountheader.php';
 ?>
     <main class="account-main">
         <section class="car account-card" aria-labelledby="register-title">
@@ -51,7 +51,7 @@ require __DIR__ . '/accountHeader.php';
                 <p class="message error" role="alert"><?php echo escape_html($error); ?></p>
             <?php endif; ?>
 
-            <form action="Register.php" method="post">
+            <form action="register.php" method="post">
                 <input type="hidden" name="csrf_token" value="<?php echo escape_html(csrf_token()); ?>">
 
                 <label for="username">Username:</label>
@@ -73,7 +73,7 @@ require __DIR__ . '/accountHeader.php';
                     <input class="button" type="submit" value="Sign up">
                 </div>
             </form>
-            <p class="account-links">Already have an account? <a href="Login.php">Log in</a>.</p>
+            <p class="account-links">Already have an account? <a href="login.php">Log in</a>.</p>
         </section>
     </main>
-<?php require __DIR__ . '/accountFooter.php'; ?>
+<?php require __DIR__ . '/accountfooter.php'; ?>
