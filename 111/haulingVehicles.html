@@ -1,0 +1,172 @@
+<html>
+
+<!-- info about the page-->
+<head>
+    <!-- allows text to have certian characters and symbols-->
+    <meta charset="UTF-8">
+
+    <!-- tab title in browser-->
+    <title>Ford Haul</title>
+
+    <!-- uses the ccs file for vehicle pages-->
+    <link rel="stylesheet" href="vehiclePages.css">
+    <link rel="stylesheet" href="generalCSS.css">
+
+    <!-- add empty image slots(temporary) -->
+    <style>
+        .image-slot {
+            background-color: #eeeeee;
+            border: 1px solid #cccccc;
+            padding: 60px 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<!-- page contents-->
+<body>
+
+<!-- NAVBAR -->
+    <div class="flex-container">
+      <div><a class="navBarLink" href="homePage.html">FORD HOME</a></div>
+      <div><a class="navBarLink" href="trucks.html">FORD Truck</a></div>
+      <div><a href="sedan.html">FORD Sedan</a></div>
+      <div><a href="sportCars.html">FORD Sport</a></div>
+      <div><a href="SUV.html">FORD SUV</a></div>
+      <div><a href="haulingVehicles.html">FORD Haul</a></div>
+      <div><a href="electricVehicles.html">FORD Electric</a></div>
+      <div><a href="commericalVehicles.html">FORD Commerical</a></div>
+      <div><a href="orderingForm.html">FORD Order</a></div>
+      <div><a href="fordHistory.html">FORD History</a></div>
+      <div><a href="Login.php">FORD Login</a></div>
+    </div>
+
+<!-- page header-->
+<header>
+    <h1>Ford Haul</h1>
+    <p>Compare different Ford hauling vehicles.</p>
+</header>
+
+<!-- main page contents-->
+<main>
+    <!-- Car 1 -->
+    <div class="car">
+        <!-- car name-->
+        <h2>Ford F-250 Super Duty</h2>
+
+        <!-- vehicle photo -->
+        <img src="photos/superduty.jpg" alt="Photo of Ford F-250 Super Duty">
+
+        <!-- photo credit -->
+        <p class="small">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:23_Ford_F-250_Super_Duty_XL_STX.jpg">HJUdall</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>)</p>
+
+        <!-- car specs -->
+        <p><strong>Description:</strong> Heavy-duty pickup for large trailers and work equipment.</p>
+        <p><strong>Engine:</strong> 6.8L gas V8</p>
+        <p><strong>Transmission:</strong> 10-speed automatic</p>
+        <p><strong>Best suited to:</strong> Towing trailers and work loads</p>
+        <p><strong>Pricing:</strong> 2026 starting MSRP: $45,975</p>
+
+        <!-- button to bring user to ordering form-->
+        <p><a class="button" href="orderingForm.html?model=Ford%20F-250%20Super%20Duty">Order Form</a></p>
+    </div>
+
+    <!-- Car 2 -->
+    <div class="car">
+        <!-- car name-->
+        <h2>Ford F-350 Super Duty</h2>
+
+        <!-- vehicle photo -->
+        <img src="photos/f350.jpg" alt="Photo of Ford F-350 Super Duty">
+
+        <!-- photo credit -->
+        <p class="small">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:2023_Ford_F-350_Super_Duty_front_view.jpg">deathpallie325</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">BY-SA 4.0</a>)</p>
+
+        <!-- car specs -->
+        <p><strong>Description:</strong> Heavy-duty pickup with greater towing and payload options.</p>
+        <p><strong>Engine:</strong> 6.7L Power Stroke turbo diesel V8</p>
+        <p><strong>Transmission:</strong> 10-speed automatic</p>
+        <p><strong>Best suited to:</strong> Larger trailers and heavy equipment</p>
+        <p><strong>Pricing:</strong> See Ford for 2026 F-350 pricing</p>
+
+        <!-- button to bring user to ordering form-->
+        <p><a class="button" href="orderingForm.html?model=Ford%20F-350%20Super%20Duty">Order Form</a></p>
+    </div>
+
+    <!-- Car 3 -->
+    <div class="car">
+        <!-- car name-->
+        <h2>Ford F-450 Super Duty</h2>
+
+        <!-- vehicle photo -->
+        <img src="photos/f450.jpg" alt="Photo of Ford F-450 Super Duty">
+
+        <!-- photo credit -->
+        <p class="small">Photo credit: <a href="https://commons.wikimedia.org/wiki/File:23_Ford_F-450_Super_Duty_Lariat.jpg">HJUdall</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>)</p>
+
+        <!-- car specs -->
+        <p><strong>Description:</strong> Commercial-grade pickup built for especially heavy loads.</p>
+        <p><strong>Engine:</strong> 6.7L Power Stroke turbo diesel V8</p>
+        <p><strong>Transmission:</strong> 10-speed automatic</p>
+        <p><strong>Best suited to:</strong> Very heavy towing and hauling</p>
+        <p><strong>Pricing:</strong> See Ford for 2026 F-450 pricing</p>
+
+        <!-- button to bring user to ordering form-->
+        <p><a class="button" href="orderingForm.html?model=Ford%20F-450%20Super%20Duty">Order Form</a></p>
+    </div>
+
+    <!-- model comparison section-->
+    <h2>Compare the Models</h2>
+
+    <!-- table structure for car specs(needs to be filled)-->
+    <div class="table-box">
+        <table>
+            <!-- table caption-->
+            <caption>Ford hauling truck comparison</caption>
+
+            <!-- header row-->
+            <thead>
+                <tr>
+                    <th scope="col">Model</th>
+                    <th scope="col">Engine</th>
+                    <th scope="col">Transmission</th>
+                    <th scope="col">Power</th>
+                </tr>
+            </thead>
+
+            <!-- rows with values-->
+            <tbody>
+                <tr>
+                    <th scope="row">Ford F-250 Super Duty</th>
+                    <td>6.8L gas V8</td>
+                    <td>10-speed automatic</td>
+                    <td>405 hp</td>
+                </tr>
+                <tr>
+                    <th scope="row">Ford F-350 Super Duty</th>
+                    <td>6.7L Power Stroke turbo diesel V8</td>
+                    <td>10-speed automatic</td>
+                    <td>475 hp</td>
+                </tr>
+                <tr>
+                    <th scope="row">Ford F-450 Super Duty</th>
+                    <td>6.7L Power Stroke turbo diesel V8</td>
+                    <td>10-speed automatic</td>
+                    <td>475 hp</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</main>
+
+<!-- footer of page-->
+<footer>
+    <!-- project info-->
+    <p>Ford Vehicle Showcase - CS 268 Student Project</p>
+
+    <!-- maybe more here(?)-->
+</footer>
+
+</body>
+</html>
