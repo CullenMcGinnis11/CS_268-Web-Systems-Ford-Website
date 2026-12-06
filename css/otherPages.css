@@ -65,6 +65,8 @@ form textarea {
 
     /* specified width includes the padding and border width */
     box-sizing: border-box;
+    width: 100%;
+    max-width: 36rem;
 
     padding: 10px;
     border: 1px solid #aebbc5;
@@ -74,4 +76,11 @@ form textarea {
 /* adds spacing above buttons on the order page */
 .form-buttons {
     margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    .vehicle-grid,
+    .history-photos {
+        grid-template-columns: 1fr;
+    }
 }
