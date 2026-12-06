@@ -1,0 +1,78 @@
+/* Login pages reuse the existing website colors and card styles. */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.account-main {
+    max-width: 460px;
+    flex: 1;
+}
+
+.account-card {
+    padding: 25px;
+}
+
+.account-card h2 {
+    margin-top: 0;
+}
+
+.account-card input:not([type="hidden"]),
+.account-card button {
+    width: 100%;
+    font-size: 16px;
+}
+
+.account-card .button {
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.account-card input:focus-visible,
+.account-card button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #175b85;
+    outline-offset: 3px;
+}
+
+.message {
+    padding: 10px 12px;
+    border: 1px solid;
+}
+
+.error {
+    background-color: #fff2f2;
+    border-color: #b74141;
+    color: #8b2020;
+}
+
+.success {
+    background-color: #edf7ee;
+    border-color: #387444;
+    color: #23502c;
+}
+
+.field-help {
+    margin: 5px 0 0;
+}
+
+.account-links {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .flex-container div {
+        flex: 1 0 33%;
+    }
+
+    .flex-container a {
+        padding: 10px 5px;
+        font-size: 13px;
+    }
+
+    .account-card {
+        padding: 20px;
+    }
+}
